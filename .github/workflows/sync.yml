@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: sync-ota-cnb
+  group: sync-external-libpng-cnb
   cancel-in-progress: false
 
 jobs:
